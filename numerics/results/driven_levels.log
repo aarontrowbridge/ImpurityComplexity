@@ -1,0 +1,6 @@
+two independent levels, the second crossing zero, β = 3, t ≤ 4
+  error in <d d†> 2.9e-15, in <n n> 3.3e-15, ‖<1,0|G_R‖ = 0.0e+00
+  driving the levels changes <d d†> by up to 0.11; frozen auxiliary frequencies are off by 0.11
+a second set of drives, β = 2, t = 2
+  error in <d d†> 1.1e-15, in <n n> 8.7e-16, ‖<1,0|G_R‖ = 0.0e+00
+  driving the levels changes <d d†> by up to 0.06; frozen auxiliary frequencies are off by 0.06

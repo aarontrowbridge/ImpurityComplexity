@@ -1,0 +1,9 @@
+ImpurityComplexity/.lake/
+__pycache__/
+*.aux
+*.log
+!numerics/results/*.log
+*.out
+*.toc
+numerics/Manifest.toml
+.DS_Store

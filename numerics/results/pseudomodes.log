@@ -1,0 +1,32 @@
+rational density on [1/2, 1]
+density          poles   constant   min r̃/T   L¹ error
+box                105   0.25       0.50      1.7e-01
+box                271   0.24       0.48      1.6e-02
+box                487   0.15       0.29      7.7e-04
+box                767   0.08       0.15      3.1e-05
+square root        105   0.04       0.08      2.7e-02
+square root        271   0.01       0.02      5.0e-04
+square root        487   0.00       0.00      5.4e-06
+square root        767   0.00       0.00      5.0e-08
+inverse root       175   0.15       0.29      2.7e-01
+inverse root       447   0.14       0.28      2.6e-02
+inverse root       847   0.14       0.28      2.2e-03
+inverse root      1375   0.14       0.28      1.7e-04
+
+damped modes with counter = field on the whole line, truncated below K quanta
+  K = 2: difference 3.0e-06 in <d d†>, 4.6e-07 in <n n>
+  K = 3: difference 2.4e-06 in <d d†>, 3.9e-07 in <n n>
+
+quench into a box bath on 1 ≤ |ω| ≤ 2: error at t = 1, 3, 6 and its bound
+  M = 1, K = 3, <d d†>   errors 2.0e-02 4.6e-02 1.2e-01   bounds 1.2e+00 3.5e+00 6.9e+00   true
+  M = 1, K = 3, <n n>    errors 9.2e-03 1.1e-02 1.8e-02   bounds 1.2e+00 3.4e+00 6.8e+00   true
+  M = 2, K = 3, <d d†>   errors 4.8e-03 1.4e-02 5.0e-02   bounds 7.0e-01 2.0e+00 4.0e+00   true
+  M = 2, K = 3, <n n>    errors 2.5e-03 2.1e-03 2.1e-03   bounds 6.8e-01 2.0e+00 3.9e+00   true
+  M = 3, K = 3, <d d†>   errors 2.1e-03 6.1e-03 2.5e-02   bounds 5.5e-01 1.6e+00 3.1e+00   true
+  M = 3, K = 3, <n n>    errors 1.1e-03 7.3e-04 3.0e-04   bounds 5.4e-01 1.5e+00 3.1e+00   true
+  M = 4, K = 3, <d d†>   errors 1.2e-03 3.4e-03 1.4e-02   bounds 4.8e-01 1.3e+00 2.7e+00   true
+  M = 4, K = 3, <n n>    errors 6.1e-04 3.6e-04 1.8e-04   bounds 4.6e-01 1.3e+00 2.6e+00   true
+  M = 2, K = 4, <d d†>   errors 4.8e-03 1.4e-02 5.0e-02   bounds 6.3e-01 1.9e+00 3.8e+00   true
+  M = 2, K = 4, <n n>    errors 2.5e-03 2.1e-03 2.1e-03   bounds 6.3e-01 1.9e+00 3.8e+00   true
+  M = 3, K = 4, <d d†>   errors 2.1e-03 6.1e-03 2.5e-02   bounds 4.9e-01 1.5e+00 2.9e+00   true
+  M = 3, K = 4, <n n>    errors 1.1e-03 7.2e-04 3.7e-04   bounds 4.9e-01 1.5e+00 2.9e+00   true

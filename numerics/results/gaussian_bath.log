@@ -1,0 +1,13 @@
+   ε        M    3/π ln(1/ε)+3   sup error / bound
+2.5e-01     3        4.3          0.21
+1.0e-01     5        5.2          0.20
+1.0e-02     7        7.4          0.20
+1.0e-04    11       11.8          0.20
+1.0e-08    19       20.6          0.20
+1.0e-12    29       29.4          0.20
+
+correlators of the two-level impurity for t ≤ 4, against 9 Gauss–Hermite modes
+   ε        M   error <d d†>  error <n n>
+2.5e-01     3   8.4e-03       7.8e-03
+1.0e-01     5   2.3e-03       2.3e-03
+1.0e-02     7   2.8e-04       1.7e-04

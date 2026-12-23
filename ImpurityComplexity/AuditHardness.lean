@@ -1,0 +1,445 @@
+import ImpurityComplexity.TheoremEightFixedImpurityClosure
+import ImpurityComplexity.SpinBosonSqueezing
+import ImpurityComplexity.TheoremSevenFermionicEncoding
+import ImpurityComplexity.LorentzianStability
+import ImpurityComplexity.TheoremEightCompilationAndBareLink
+import ImpurityComplexity.TheoremEightFourteenModeReadout
+import ImpurityComplexity.TheoremEightEndToEnd14Mode
+import ImpurityComplexity.ManyFoldClosure
+import ImpurityComplexity.MultiOrbitalQMA
+import ImpurityComplexity.OpenQuestionsGaplessAndDQC1
+import ImpurityComplexity.BosonManyFoldHardness
+import ImpurityComplexity.BosonEquilibriumHardness
+import ImpurityComplexity.TheoremEightBQPContainment
+import ImpurityComplexity.BosonEquilibriumBQPContainment
+import ImpurityComplexity.BosonFourWaveHardness
+import ImpurityComplexity.TheoremEightSIAM
+import ImpurityComplexity.GaussianPolyTime
+import ImpurityComplexity.GibbsLipschitz
+import ImpurityComplexity.DQC1Hardness
+import ImpurityComplexity.BQPHardness
+import ImpurityComplexity.KrawtchoukSidon
+import ImpurityComplexity.HardnessPerturbative
+import ImpurityComplexity.HardnessAssembly
+import ImpurityComplexity.HardnessFockAssembly
+import ImpurityComplexity.MultiOrbitalHardness
+import ImpurityComplexity.ManyFoldHardness
+import ImpurityComplexity.SpinBosonCutoff
+import ImpurityComplexity.HardnessEndToEnd
+import ImpurityComplexity.HardnessSingleGate
+import ImpurityComplexity.HardnessClosure
+import ImpurityComplexity.TheoremSevenImpurityClosure
+import ImpurityComplexity.HardnessBulletproof
+
+open ImpurityComplexity
+
+-- Lemma 14 (GibbsLipschitz.lean)
+#print axioms gibbs_lipschitz
+
+-- Proposition 4 & Theorem 7 (DQC1Hardness.lean)
+#print axioms dqc1_correlator_identity
+#print axioms dqc1_prob_identity
+#print axioms twoMode_car
+#print axioms majorana_pauli_algebra
+#print axioms off_resonant_leakage_le
+#print axioms dqc1_ctrlU_trace_readout
+#print axioms dqc1_normalized_readout
+#print axioms dqc1_readout_approx
+
+-- Theorem 8 (BQPHardness.lean)
+#print axioms exact_fermi_sea_eigenstate
+#print axioms exact_fermi_sea_evolution
+#print axioms fermi_sea_ground_prob_ge
+#print axioms interacting_gibbs_ground_bound
+#print axioms sidon_detuning_ge
+#print axioms bqp_uncompute_amplitude
+#print axioms bqp_green_function_readout
+#print axioms bqp_decision_gap
+#print axioms lorentzian_damping_error_le
+#print axioms lorentzian_bath_extension_bound
+
+-- Theorem 8 (KrawtchoukSidon.lean)
+#print axioms exists_B3_sidon_set
+#print axioms krawtchouk_evolution
+#print axioms krawtchouk_pst
+
+-- Proposition (Gaussian beta=0 P-time quadrature, GaussianPolyTime.lean)
+#print axioms gaussian_shifted_poisson
+#print axioms gaussian_beta0_quadrature_bound
+#print axioms gaussian_beta0_mode_count
+
+-- Theorems 7 & 8 perturbative / dispersion / B6 Sidon / star-graph cores (HardnessPerturbative.lean)
+#print axioms exists_B6_sidon_set
+#print axioms b6_sidon_detuning_ge
+#print axioms tight_binding_dispersion_at_pi_div_two
+#print axioms tight_binding_cubic_dispersion_bound
+#print axioms wavepacket_dispersion_phase_error
+#print axioms wavepacket_l2_dispersion_error
+#print axioms schrieffer_wolff_commutator
+#print axioms schrieffer_wolff_skew
+#print axioms schrieffer_wolff_stark_shift_formula
+#print axioms rwa_schrieffer_wolff_evolution_bound
+#print axioms star_graph_secular_and_overlap
+#print axioms strict_diag_dominant_isUnit
+#print axioms star_graph_jacobian_invertible
+
+-- Star-graph Newton/Banach convergence, multi-plateau reflection, and assembled error budgets
+#print axioms ImpurityComplexity.star_graph_id_sub_J_norm_le
+#print axioms ImpurityComplexity.star_graph_newton_convergence
+#print axioms ImpurityComplexity.single_step_reflection_le
+#print axioms ImpurityComplexity.multi_plateau_reflection_bound
+#print axioms ImpurityComplexity.dqc1_assembled_readout_bound
+#print axioms ImpurityComplexity.bqp_assembled_decision_gap
+
+-- End-to-end many-body Fock-space assembly (HardnessFockAssembly.lean)
+#print axioms ImpurityComplexity.fock_circuit_composition_error
+#print axioms ImpurityComplexity.normalized_trace_correlator_perturbation
+#print axioms ImpurityComplexity.theorem_seven_fock_assembly
+#print axioms ImpurityComplexity.density_to_pure_state_trace_le
+#print axioms ImpurityComplexity.theorem_eight_fock_assembly
+
+-- Multi-orbital low-temperature NP/ETH hardness & beta=0 obstructions (MultiOrbitalHardness.lean)
+#print axioms ImpurityComplexity.ising_thermal_energy_gap_le
+#print axioms ImpurityComplexity.ising_linear_beta_concentration
+#print axioms ImpurityComplexity.ising_unique_integer_rounding
+#print axioms ImpurityComplexity.multi_orbital_ising_gibbs_recovery
+#print axioms ImpurityComplexity.dual_rail_washout_bound
+#print axioms ImpurityComplexity.unital_channel_contraction_bound
+
+-- Many-fold OTOCs & commuting aperiodic smooth-bath drives (ManyFoldHardness.lean)
+#print axioms ImpurityComplexity.nyquist_wannier_orthonormal
+#print axioms ImpurityComplexity.nyquist_shift_exact
+#print axioms ImpurityComplexity.nyquist_gapped_phase_one
+#print axioms ImpurityComplexity.short_pulse_swap_error
+#print axioms ImpurityComplexity.many_fold_bqp_decision_gap
+
+-- Smooth bosonic bath Fock cutoff vs. parametric squeezing (SpinBosonCutoff.lean)
+#print axioms ImpurityComplexity.damped_displacement_norm_le_linear
+#print axioms ImpurityComplexity.damped_displacement_norm_le_inv_gamma
+#print axioms ImpurityComplexity.damped_displacement_norm_le_min
+#print axioms ImpurityComplexity.poisson_fock_tail_le
+#print axioms ImpurityComplexity.poisson_fock_tail_le_eps
+#print axioms ImpurityComplexity.thermal_boson_fock_tail_le
+#print axioms ImpurityComplexity.thermal_boson_fock_tail_le_eps
+#print axioms ImpurityComplexity.bosonic_hilbert_dim_quasipoly
+#print axioms ImpurityComplexity.parametric_squeezing_photon_growth
+
+-- Discharged end-to-end Fock-space assembly for Theorems 7 & 8 (HardnessEndToEnd.lean)
+#print axioms ImpurityComplexity.fockEvol_eigenvec_exact
+#print axioms ImpurityComplexity.gibbs_ground_state_psd_gap
+#print axioms ImpurityComplexity.rwa_per_gate_fock_error
+#print axioms ImpurityComplexity.theorem_seven_rwa_fock_assembly
+#print axioms ImpurityComplexity.theorem_eight_rwa_fock_assembly
+#print axioms ImpurityComplexity.three_step_distinctness_nontrivial
+#print axioms ImpurityComplexity.exists_nonresonant_integer_assignment
+#print axioms ImpurityComplexity.nonresonant_detuning_ge
+
+-- Single-gate Schur-test RWA, CAR/bath-drift, and bare-basis Theorem 8 assembly (HardnessSingleGate.lean)
+#print axioms ImpurityComplexity.schur_test_opNorm_le
+#print axioms ImpurityComplexity.swGenerator_opNorm_le
+#print axioms ImpurityComplexity.rwa_sparse_detuned_fock_error
+#print axioms ImpurityComplexity.car_op_norm_le_one
+#print axioms ImpurityComplexity.bath_hamiltonian_norm_le
+#print axioms ImpurityComplexity.fast_gate_bath_drift_bound
+#print axioms ImpurityComplexity.fockEvol_unitary_conj
+#print axioms ImpurityComplexity.gibbs_unitary_conj
+#print axioms ImpurityComplexity.theorem_eight_bare_basis_rwa_assembly
+
+-- HardnessClosure.lean (Theorem 8 explicit 2^N JW CAR & 3-body dressed sparsity + Theorem 7 continuous-time wavepacket plateau telescoping)
+#print axioms ImpurityComplexity.jw_fock_car
+#print axioms ImpurityComplexity.jw_annihilate_row_col_l1
+#print axioms ImpurityComplexity.jw_create_row_col_l1
+#print axioms ImpurityComplexity.row_l1_mul_le
+#print axioms ImpurityComplexity.col_l1_mul_le
+#print axioms ImpurityComplexity.dressed_op_row_col_l1
+#print axioms ImpurityComplexity.three_body_dressed_row_col_l1
+#print axioms ImpurityComplexity.off_resonant_mask_spec
+#print axioms ImpurityComplexity.fockEvol_add_commute
+#print axioms ImpurityComplexity.wavepacket_plateau_slice_bound
+#print axioms ImpurityComplexity.wavepacket_multi_plateau_telescoping
+#print axioms ImpurityComplexity.theorem_seven_wavepacket_plateau_instantiation
+#print axioms ImpurityComplexity.theorem_eight_jw_dressed_end_to_end
+#print axioms ImpurityComplexity.dftMatrix_unitary
+#print axioms ImpurityComplexity.tight_binding_finite_dispersion_bound
+#print axioms ImpurityComplexity.theorem_seven_tight_binding_plateau_closure
+
+-- Concrete Theorem 8 Fock-space closure & Theorem 7 tensor-product Fejér-wavepacket plateau closure (HardnessClosure.lean Parts E & F)
+#print axioms ImpurityComplexity.fermiSea_energy_gap
+#print axioms ImpurityComplexity.dressedAnnihilate_fermiSea_zero
+#print axioms ImpurityComplexity.theorem_eight_concrete_fock_closure
+#print axioms ImpurityComplexity.fejer_tail_bound
+#print axioms ImpurityComplexity.theorem_seven_concrete_tensor_plateau_closure
+
+-- Concrete nearest-neighbor ring multi-gate closure & concrete circuit BQP decision closure (HardnessClosure.lean Part G)
+#print axioms ImpurityComplexity.ringTightBinding_eq_nn_hopping
+#print axioms ImpurityComplexity.theorem_seven_multi_gate_concrete_ring_closure
+#print axioms ImpurityComplexity.circuit_uncompute_z_expectation
+#print axioms ImpurityComplexity.theorem_eight_concrete_circuit_bqp_closure
+
+-- Impurity correlator reduction & explicit error-budget discharge (HardnessClosure.lean Part H)
+#print axioms ImpurityComplexity.fejer_disp_rms_bound
+#print axioms ImpurityComplexity.theorem_seven_multi_gate_correlator_reduction
+#print axioms ImpurityComplexity.theorem_eight_error_budget_discharged
+#print axioms ImpurityComplexity.theorem_eight_circuit_bqp_no_err_assumption
+
+-- Unconditional Theorem 8 BQP closure & explicit Theorem 7 β = 0 correlator closure (HardnessClosure.lean Part I)
+#print axioms ImpurityComplexity.theorem_eight_unconditional_bqp_closure
+#print axioms ImpurityComplexity.theorem_seven_explicit_beta_zero_correlator_with_bg
+#print axioms ImpurityComplexity.theorem_seven_explicit_beta_zero_correlator_closure
+#print axioms ImpurityComplexity.theorem_seven_explicit_beta_zero_dqc1_readout
+
+-- End-to-end Theorem 7 fermionic impurity-model bus-to-bath RWA & DQC1 closure (TheoremSevenImpurityClosure.lean)
+#print axioms ImpurityComplexity.fockEvol_sub_norm_le
+#print axioms ImpurityComplexity.rwa_integration_by_parts_bound
+#print axioms ImpurityComplexity.rwa_diagonal_off_resonant_bound
+#print axioms ImpurityComplexity.fockEvol_jwHop
+#print axioms ImpurityComplexity.fockEvol_jwHop_pi_div_two
+#print axioms ImpurityComplexity.jwSwap_sq
+#print axioms ImpurityComplexity.jwSwap_conj_annihilate_left
+#print axioms ImpurityComplexity.jwSwap_conj_annihilate_right
+#print axioms ImpurityComplexity.jwSwap_conj_annihilate_other
+#print axioms ImpurityComplexity.resonant_swap_rwa_bound
+#print axioms ImpurityComplexity.busBathSwap_conj_busPauliX
+#print axioms ImpurityComplexity.busBathSwap_conj_busPauliY
+#print axioms ImpurityComplexity.busBathSwap_conj_busPauliZ
+#print axioms ImpurityComplexity.single_gate_bus_bath_block_bound
+#print axioms ImpurityComplexity.dqc1_ctrlU_parity_bus_readout
+#print axioms ImpurityComplexity.multi_gate_bus_bath_circuit_bound
+#print axioms ImpurityComplexity.theorem_seven_full_impurity_dqc1_closure
+
+-- ── Bulletproof Closures for Theorems 7 and 8 (HardnessBulletproof) ──
+#print axioms ImpurityComplexity.busPauli2QMat_isHermitian
+#print axioms ImpurityComplexity.busPauli2QMat_opNorm_le_one
+#print axioms ImpurityComplexity.busBathSwap_conj_busPauli2Q
+#print axioms ImpurityComplexity.busBathSwap_sq_eq_diagonal
+#print axioms ImpurityComplexity.busPauli2Q_comm_swap_sq
+#print axioms ImpurityComplexity.theorem_seven_universal_pauli_poly_closure
+#print axioms ImpurityComplexity.fixedImpurityThreeBody_isHermitian
+#print axioms ImpurityComplexity.fixedImpurityThreeBody_annihilates_vacuum
+#print axioms ImpurityComplexity.theorem_eight_bare_impurity_rwa_bqp_closure
+#print axioms ImpurityComplexity.fermiSeaEnergy_dualRailNonUniformSpectrum_encState
+#print axioms ImpurityComplexity.theorem_eight_nonvacuous_number_conserving_rwa_bqp
+#print axioms ImpurityComplexity.theorem_seven_nonvacuous_stress_test
+
+-- v7 Fixed-Impurity Star-Graph Closure (Parts 1-7D)
+#print axioms ImpurityComplexity.exists_star_graph_channel
+#print axioms ImpurityComplexity.exists_disjoint_star_graph_channels
+#print axioms ImpurityComplexity.fixedImpurity10_isHermitian
+#print axioms ImpurityComplexity.fixedImpurity10_annihilates_vacuum
+#print axioms ImpurityComplexity.offResPart_detuned_of_int_spectrum
+#print axioms ImpurityComplexity.fixedImpurity10_row_col_l1
+#print axioms ImpurityComplexity.exists_nonresonant_circuit_int_energies
+#print axioms ImpurityComplexity.resonant_2body_unique
+#print axioms ImpurityComplexity.resonant_3body_unique_gen
+#print axioms ImpurityComplexity.resPart_twoBody_encGenState
+#print axioms ImpurityComplexity.resPart_twoBody_right_encGenState
+#print axioms ImpurityComplexity.resPart_threeBody_encGenState
+#print axioms ImpurityComplexity.resPart_threeBody_right_encGenState
+
+-- v8 End-to-End Fixed-Impurity Star-Graph BQP-Hardness Closure (Parts 7E-8)
+#print axioms ImpurityComplexity.resPart_fixedImpurity10_mulVec_encGenState
+#print axioms ImpurityComplexity.theorem_eight_fixed_impurity_star_graph_closure
+#print axioms ImpurityComplexity.theorem_eight_fixed_impurity_star_graph_bqp_closure
+#print axioms ImpurityComplexity.effKrawtchoukScale_inv_poly_of_balanced
+
+-- v11 Closures: Prop. 8(b) Exact Parametric Squeezing (SpinBosonSqueezing.lean)
+#print axioms ImpurityComplexity.fock_ccr
+#print axioms ImpurityComplexity.squeezedVacuum_zero
+#print axioms ImpurityComplexity.squeezedVacuum_schrodinger
+#print axioms ImpurityComplexity.squeezedVacuum_hasSum_norm_sq
+#print axioms ImpurityComplexity.squeezedVacuum_hasSum_photon_number
+#print axioms ImpurityComplexity.squeezedVacuum_photon_growth_lower_bound
+#print axioms ImpurityComplexity.bogoliubovAnnih_heisenberg
+#print axioms ImpurityComplexity.bogoliubov_ccr
+#print axioms ImpurityComplexity.bogoliubov_vacuum_photon_number
+#print axioms ImpurityComplexity.proposition_8b_parametric_squeezing
+#print axioms ImpurityComplexity.proposition_8b_witness
+
+-- v11 Closures: Theorem 7 Fermionic O(log L)-Orbital Encoding (TheoremSevenFermionicEncoding.lean)
+#print axioms ImpurityComplexity.H_bath_ferm_eq_fockEmbedKron
+#print axioms ImpurityComplexity.H_hyb_ferm_eq_fockEmbedKron
+#print axioms ImpurityComplexity.isImpurityLocal_even_comm_bathAnnihilate
+#print axioms ImpurityComplexity.pairEmbedMat_isometry
+#print axioms ImpurityComplexity.fermionParityMat_mul_pairEmbedMat
+#print axioms ImpurityComplexity.isometry_trace_correlator_eq
+#print axioms ImpurityComplexity.theorem_seven_fermionic_orbital_closure
+#print axioms ImpurityComplexity.theorem_seven_fermionic_nonvacuous_witness
+
+-- v11 Closures: Theorem 8 Lorentzian Bath Broadening + Lemma 2 (LorentzianStability.lean)
+#print axioms ImpurityComplexity.lorentzian_conv_sub_le
+#print axioms ImpurityComplexity.lorentzian_level_sub_le
+#print axioms ImpurityComplexity.lorentzian_kernel_L1_sub_le_keldysh
+#print axioms ImpurityComplexity.lorentzian_correlator_stability_continuum
+#print axioms ImpurityComplexity.theorem_eight_lorentzian_bath_stability_keldysh
+#print axioms ImpurityComplexity.theorem_eight_lorentzian_bqp_decision_gap
+#print axioms ImpurityComplexity.theorem_eight_lorentzian_channels_keldysh
+#print axioms ImpurityComplexity.lorentzian_stability_witness
+
+-- v11 Closures: Theorem 8 Balanced Compilation & Bare-to-Dressed Bogoliubov Link (TheoremEightCompilationAndBareLink.lean)
+#print axioms ImpurityComplexity.exists_bogoliubov_fock_unitary
+#print axioms ImpurityComplexity.bogoliubov_conj_fixedImpurity10
+#print axioms ImpurityComplexity.theorem_eight_bare_linked_closure
+#print axioms ImpurityComplexity.theorem_eight_bare_linked_bqp_closure
+#print axioms ImpurityComplexity.compileUnivCircuit_length_le
+#print axioms ImpurityComplexity.compileUnivCircuit_balanced
+#print axioms ImpurityComplexity.compileUnivCircuit_unitary
+#print axioms ImpurityComplexity.compileUncompute_diag
+#print axioms ImpurityComplexity.theorem_eight_universal_circuit_bqp_closure
+#print axioms ImpurityComplexity.theorem_eight_concrete_yes_witness
+
+-- v11 Closures: Theorem 8 14-Mode Impurity, Fermi Sea & Single-Particle Green's Function Readout (TheoremEightFourteenModeReadout.lean & TheoremEightEndToEnd14Mode.lean)
+#print axioms ImpurityComplexity.fixedImpurity14_isHermitian
+#print axioms ImpurityComplexity.fixedImpurity14_annihilates_fermiSea
+#print axioms ImpurityComplexity.exists_disjoint_star_graph_channels_14
+#print axioms ImpurityComplexity.exists_nonresonant_14mode_int_energies
+#print axioms ImpurityComplexity.effKrawtchoukScale14_inv_poly_of_balanced
+#print axioms ImpurityComplexity.resPart_fixedImpurity14_mulVec_enc14State
+#print axioms ImpurityComplexity.ideal_green_function_14mode
+#print axioms ImpurityComplexity.theorem_eight_14mode_green_function_closure
+#print axioms ImpurityComplexity.theorem_eight_14mode_bqp_green_function_readout
+#print axioms ImpurityComplexity.theorem_eight_14mode_witness_instance
+#print axioms ImpurityComplexity.bogoliubov_conj_fixedImpurity14
+#print axioms ImpurityComplexity.theorem_eight_14mode_bare_linked_bqp_readout
+#print axioms ImpurityComplexity.compiled14UncomputeLength_le
+#print axioms ImpurityComplexity.compileUncompute14_balanced
+#print axioms ImpurityComplexity.compileUncompute14_diag
+#print axioms ImpurityComplexity.theorem_eight_complete_end_to_end
+#print axioms ImpurityComplexity.theorem_eight_complete_yes_witness
+
+-- v11 Closures: Proposition 7 Many-Fold OTOCs & Commuting Boxcar Drive + D_osc = Θ(n) (ManyFoldClosure.lean)
+#print axioms ImpurityComplexity.fockEvol_hNWPos_shift
+#print axioms ImpurityComplexity.bath_nw_shift_conj_jwSwap
+#print axioms ImpurityComplexity.many_fold_otoc_circuit_error
+#print axioms ImpurityComplexity.proposition_seven_part_a_many_fold_closure
+#print axioms ImpurityComplexity.commuting_drive_schrodinger_ode
+#print axioms ImpurityComplexity.circuitDriveSchedule_exact
+#print axioms ImpurityComplexity.boxcar_drive_floquet_band
+#print axioms ImpurityComplexity.boxcar_drive_D_osc_lower_bound
+#print axioms ImpurityComplexity.proposition_seven_part_b_full_closure
+#print axioms ImpurityComplexity.proposition_seven_witness_n2
+
+-- v11 Expansions: Multi-Orbital QMA Promise Preservation (MultiOrbitalQMA.lean) & β=0 O(1)-Orbital Obstructions (OpenQuestionsGaplessAndDQC1.lean)
+#print axioms ImpurityComplexity.quantum_gibbs_energy_concentration
+#print axioms ImpurityComplexity.multi_orbital_qma_gibbs_promise_preservation
+#print axioms ImpurityComplexity.multi_orbital_qma_gibbs_promise_preservation_sixth
+#print axioms ImpurityComplexity.multi_orbital_qma_witness
+#print axioms ImpurityComplexity.beta_zero_one_sided_green_identity
+#print axioms ImpurityComplexity.liouville_z_trail_branching
+#print axioms ImpurityComplexity.liouville_two_body_z_trail_orthogonal
+#print axioms ImpurityComplexity.beta_zero_one_sided_green_witness_fin2
+#print axioms ImpurityComplexity.liouville_z_trail_branching_witness_fin4
+
+-- v11 Expansions: Bosonic Many-Fold & Driven Smooth-Bath BQP-Completeness (BosonManyFoldHardness.lean)
+#print axioms ImpurityComplexity.BosonManyFold.boson_ccr_lt_K
+#print axioms ImpurityComplexity.BosonManyFold.boson_bath_shift_exact_perm
+#print axioms ImpurityComplexity.BosonManyFold.boson_swap_pulse_no_bunching
+#print axioms ImpurityComplexity.BosonManyFold.boson_many_fold_part_a_closure
+#print axioms ImpurityComplexity.BosonManyFold.boson_many_fold_part_b_closure
+#print axioms ImpurityComplexity.BosonManyFold.boson_many_fold_witness_n2
+
+-- v11 Expansions: Bosonic Equilibrium 12-Mode Kerr/3-Wave-Mixing BQP-Hardness (BosonEquilibriumHardness.lean)
+#print axioms ImpurityComplexity.BosonEquilibrium.boson_kerr_bounded_below
+#print axioms ImpurityComplexity.BosonEquilibrium.boson_vacuum_exact_ground_state
+#print axioms ImpurityComplexity.BosonEquilibrium.exists_boson_positive_energies
+#print axioms ImpurityComplexity.BosonEquilibrium.exists_disjoint_star_graph_channels_12
+#print axioms ImpurityComplexity.BosonEquilibrium.fixedBosonImpurity12_isHermitian
+#print axioms ImpurityComplexity.BosonEquilibrium.fixedBosonImpurity12_annihilates_vacuum
+#print axioms ImpurityComplexity.BosonEquilibrium.compileBosonCircuit_length_le
+#print axioms ImpurityComplexity.BosonEquilibrium.compileBosonCircuit_balanced
+#print axioms ImpurityComplexity.BosonEquilibrium.compileBosonCircuit_diag
+#print axioms ImpurityComplexity.BosonEquilibrium.effKrawtchoukScaleBos_inv_poly_of_balanced
+#print axioms ImpurityComplexity.BosonEquilibrium.ideal_green_function_boson
+#print axioms ImpurityComplexity.BosonEquilibrium.boson_three_stage_krawtchouk_readout
+#print axioms ImpurityComplexity.BosonEquilibrium.theorem_boson_equilibrium_bqp_universal
+#print axioms ImpurityComplexity.BosonEquilibrium.boson_lorentzian_bqp_extension
+#print axioms ImpurityComplexity.BosonEquilibrium.theorem_boson_equilibrium_bqp_witness
+
+-- v11 Table-3 Closure: Theorem 8 Self-Contained BQP Containment (TheoremEightBQPContainment.lean)
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.tfd_midpoint_split_eq
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.tfd_split_norm_le_one
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.tfd_split_kron
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.tfd_isometry_lift
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.dark_tfd_evolved_coeff_le_one
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.dark_tfd_subspace_dim_le
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.dark_tfd_fock_support_le
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.hadamard_test_born_prob
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.hadamard_test_uncontrolled_trotter
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.green_function_majorana_decomp
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.correlator_imp_majorana_decomp
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.quantum_ctqmc_unitary
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.norm_heis_trotter_rnd_le
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.BQPParam.poly_all_resources
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.bqp_trotter_unitary_correlator
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.bqp_lincomb_unitary_correlators
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.theorem_eight_bqp_containment_general
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.theorem_eight_bqp_containment_green_function
+#print axioms ImpurityComplexity.TheoremEightBQPContainment.theorem_eight_bqp_containment_witness
+
+-- v14 Expansion: Bosonic Equilibrium BQP Containment & Completeness (BosonEquilibriumBQPContainment.lean)
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.boson_unbounded_gibbs_tail
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.boson_unbounded_gibbs_tail_of_beta
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.gibbs_vacuum_trace_bound
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.boson_gibbs_vacuum_approx
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.bosonTrotterCirc_length
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.bosonTrotterCirc_error
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.boson_hadamard_born_spec
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.boson_hadamard_estimator_concentration
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.boson_equilibrium_bqp_containment_general
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.boson_equilibrium_bqp_containment_bool
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.bosonAnnihQ_pauli
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.bosonCreateQ_pauli
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.bosonNumberQ_pauli
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.bosonHopQ_pauli
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.bosonThreeWaveQ_pauli
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.bosonFourWaveQ_pauli
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.CPauliList.toBosonPauliHam_spec
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.boson_pauli_decomp_exact
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.boson_equilibrium_bqp_containment_for_hardness
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.prop_eleven_c_boson_bqp_completeness_pair
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.boson_equilibrium_bqp_containment_witness
+#print axioms ImpurityComplexity.BosonEquilibriumBQPContainment.boson_equilibrium_bqp_completeness_witness
+
+-- v14 Expansion: Strictly <= 4-Wave Kerr Bosonic Equilibrium BQP-Hardness (BosonFourWaveHardness.lean)
+#print axioms ImpurityComplexity.BosonFourWaveHardness.boson_4wave_kerr_bounded_below
+#print axioms ImpurityComplexity.BosonFourWaveHardness.boson_4wave_vacuum_exact_ground_state
+#print axioms ImpurityComplexity.BosonFourWaveHardness.fixedBosonImpurity12_4wave_isHermitian
+#print axioms ImpurityComplexity.BosonFourWaveHardness.fixedBosonImpurity12_4wave_annihilates_vacuum
+#print axioms ImpurityComplexity.BosonFourWaveHardness.fixedBosonImpurity12_4wave_max_degree_four
+#print axioms ImpurityComplexity.BosonFourWaveHardness.compileBosonCircuit_4wave_diag
+#print axioms ImpurityComplexity.BosonFourWaveHardness.compileBosonCircuit_4wave_length_le
+#print axioms ImpurityComplexity.BosonFourWaveHardness.exists_nonresonant_integer_assignment_shifted
+#print axioms ImpurityComplexity.BosonFourWaveHardness.exists_boson_4wave_nonresonant_energies
+#print axioms ImpurityComplexity.BosonFourWaveHardness.effKrawtchoukScale4w_inv_poly
+#print axioms ImpurityComplexity.BosonFourWaveHardness.enc4w_energy_const
+#print axioms ImpurityComplexity.BosonFourWaveHardness.resPart_fixedBosonImpurity12_4wave_mulVec_bosStageVec4w
+#print axioms ImpurityComplexity.BosonFourWaveHardness.boson_4wave_cz_5step_exact
+#print axioms ImpurityComplexity.BosonFourWaveHardness.fockEvol_resPart_fixedBosonImpurity12_4wave_mulVec_init
+#print axioms ImpurityComplexity.BosonFourWaveHardness.ideal_green_function_boson_4wave
+#print axioms ImpurityComplexity.BosonFourWaveHardness.boson_4wave_three_stage_krawtchouk_readout
+#print axioms ImpurityComplexity.BosonFourWaveHardness.theorem_boson_4wave_equilibrium_bqp_universal
+#print axioms ImpurityComplexity.BosonFourWaveHardness.boson_4wave_lorentzian_bqp_extension
+#print axioms ImpurityComplexity.BosonFourWaveHardness.theorem_boson_4wave_equilibrium_bqp_witness
+
+-- v14 Headline: Single-Orbital (N_orb = 1) Anderson Impurity Model (SIAM) BQP-Completeness (TheoremEightSIAM.lean)
+#print axioms ImpurityComplexity.TheoremEightSIAM.realGateMat_orthogonal
+#print axioms ImpurityComplexity.TheoremEightSIAM.realify_circuit_mulVec
+#print axioms ImpurityComplexity.TheoremEightSIAM.realify_preserves_accept_prob
+#print axioms ImpurityComplexity.TheoremEightSIAM.half_krawtchouk_revival
+#print axioms ImpurityComplexity.TheoremEightSIAM.half_krawtchouk_circuit_readout
+#print axioms ImpurityComplexity.TheoremEightSIAM.unitary_duhamel_bound
+#print axioms ImpurityComplexity.TheoremEightSIAM.schrieffer_wolff_second_order_evol
+#print axioms ImpurityComplexity.TheoremEightSIAM.schrieffer_wolff_second_order_near_far
+#print axioms ImpurityComplexity.TheoremEightSIAM.bogoliubov_conj_siamHubbard
+#print axioms ImpurityComplexity.TheoremEightSIAM.siam_hubbard_annihilates_fermiSea
+#print axioms ImpurityComplexity.TheoremEightSIAM.siamHubbardDressed_oneUp_uniform_apply
+#print axioms ImpurityComplexity.TheoremEightSIAM.siam_1q_rot_bridge_exact
+#print axioms ImpurityComplexity.TheoremEightSIAM.siam_cz_bridge_exact
+#print axioms ImpurityComplexity.TheoremEightSIAM.siam_init_bridge_exact
+#print axioms ImpurityComplexity.TheoremEightSIAM.exists_nonresonant_in_box
+#print axioms ImpurityComplexity.TheoremEightSIAM.star_graph_bare_bath_gap_pos
+#print axioms ImpurityComplexity.TheoremEightSIAM.star_graph_bare_bath_gap_uniform_signed
+#print axioms ImpurityComplexity.TheoremEightSIAM.SIAMProgram.exists_siam_two_scale_energies
+#print axioms ImpurityComplexity.TheoremEightSIAM.SIAMProgram.siam_effective_hamiltonian_exact
+#print axioms ImpurityComplexity.TheoremEightSIAM.theorem_eight_siam_end_to_end
+#print axioms ImpurityComplexity.TheoremEightSIAM.theorem_eight_siam_lorentzian
+#print axioms ImpurityComplexity.TheoremEightSIAM.theorem_eight_siam_witness

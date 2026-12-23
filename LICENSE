@@ -1,0 +1,31 @@
+BSD 3-Clause License (with Patent Rights Reservation)
+
+Copyright (c) 2026 Aaron Trowbridge. All rights reserved.
+
+Permission to use, copy, modify, and distribute this software and its
+documentation in source and binary forms, with or without modification, is
+granted provided that:
+
+1. Source distributions retain the above copyright notice, this list of
+   conditions, and the disclaimer below.
+2. Binary distributions reproduce the above copyright notice, this list of
+   conditions, and the disclaimer below in the documentation or other
+   materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+PATENT RIGHTS RESERVATION:
+This license grants copyright permissions for academic verification and
+reproducibility only. No express or implied patent license, covenant not to
+sue, or other right under any patent or patent application is granted by
+this license or by the distribution of this repository. Commercial
+implementation or licensing inquiries may be directed to the copyright
+holder.
+
+DISCLAIMER:
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
