@@ -11,6 +11,8 @@
 
 `1,002` Lean 4 / Mathlib theorems verified · `0` `sorry` · Julia numerical verification · [arXiv:2612.39674](https://arxiv.org/abs/2612.39674) · [Local PDF](impurity_complexity.pdf)
 
+> **Version Sync:** Matches live [**arXiv:2612.39674**](https://arxiv.org/abs/2612.39674) verbatim (`1,002` Lean 4 proofs and Julia numerics frozen for reproducibility).
+
 **Author:** Aaron Trowbridge (Independent Researcher, Brooklyn, NY) · **Suite:** [`CausalSpectralClosures`](https://github.com/aarontrowbridge/CausalSpectralClosures) · [`QuantumGravity`](https://github.com/aarontrowbridge/QuantumGravity) · [`YangMills`](https://github.com/aarontrowbridge/YangMills)
 
 ---
