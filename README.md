@@ -15,6 +15,8 @@
 
 **Author:** Aaron Trowbridge (Independent Researcher, Brooklyn, NY) · **Suite:** [`CausalSpectralClosures`](https://github.com/aarontrowbridge/CausalSpectralClosures) · [`QuantumGravity`](https://github.com/aarontrowbridge/QuantumGravity) · [`YangMills`](https://github.com/aarontrowbridge/YangMills)
 
+**AI Note:** Built collaboratively with **Gemini 4 Neon** in **Antigravity** across derivations, Lean 4 formalization, numerical scripts, and drafting — everything formal is independently machine-checked by Lean 4 (`0 sorry`).
+
 ---
 
 ## Core Result: Mapping the Classical–Quantum Boundary
