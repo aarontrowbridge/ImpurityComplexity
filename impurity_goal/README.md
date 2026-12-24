@@ -12,6 +12,7 @@ It lives cleanly outside `ImpurityComplexity/` so that the published library (`I
 | **Cross-Domain Bridge 1** | `frontier_1_upgrades_finite_T_4d_quantum_gravity` | **PROVED (`0` `sorry`)** | Strictly `[propext, Classical.choice, Quot.sound]` |
 | **Cross-Domain Bridge 2** | `frontier_4_upgrades_lorentzian_spectral_frg` | **PROVED (`0` `sorry`)** | Strictly `[propext, Classical.choice, Quot.sound]` |
 | **Cross-Domain Bridge 3** | `tri_domain_herglotz_ricci_os_unification` | **PROVED (`0` `sorry`)** | Strictly `[propext, Classical.choice, Quot.sound]` |
+| **Frontier Analytic Bridge (`294` lines)** | `impurity_goal/ImpurityFrontiersBridge.lean` (`IF-1`, `IF-3`, `IF-4`) | **PROVED (`0` `sorry`)** — Brownian zero-cusp, `(1/4)^k` Z-trail, exact `γ = (3/2) t_*` DMFT `q ≤ 1/4` | Strictly `[propext, Classical.choice, Quot.sound]` |
 | **Open Leaf `IF-1`** | `if1_sub_ohmic_correlated_bosonic_quasipoly` | **OPEN (`sorry` #1 of 5)** | Isolated `sorryAx` |
 | **Open Leaf `IF-2`** | `if2_gapless_zero_temp_fermionic_beyond_aux_modes` | **OPEN (`sorry` #2 of 5)** | Isolated `sorryAx` |
 | **Open Leaf `IF-3`** | `if3_beta0_o1_orbital_dqc1_dichotomy` | **OPEN (`sorry` #3 of 5)** | Isolated `sorryAx` |
@@ -67,3 +68,9 @@ Expected result:
 - All `3` bridge theorems print strictly `[propext, Classical.choice, Quot.sound]` (`0` `sorryAx`).
 - Each of `if1..if5` isolates `sorryAx` cleanly to itself.
 - Once all `5` open leaves are closed, `-DwarningAsError=true` exits `0` with zero warnings and zero `sorryAx`.
+
+To verify the standalone zero-`sorry` frontier analytic bridge (`IF-1` Brownian zero-cusp vs. Lorentzian cusp, `IF-3` `(1/4)^k` Z-trail & ring dispersion, and `IF-4` exact `γ = (3/2) t_*` DMFT `q ≤ 1/4` threshold):
+
+```bash
+PATH="$HOME/.elan/bin:$PATH" lake env lean -DwarningAsError=true ../ImpurityComplexity/impurity_goal/ImpurityFrontiersBridge.lean
+```

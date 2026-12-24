@@ -11,7 +11,7 @@
 
 `1,002` Lean 4 / Mathlib theorems verified · `0` `sorry` · Julia numerical verification · [arXiv:2612.39674](https://arxiv.org/abs/2612.39674) · [Local PDF](impurity_complexity.pdf)
 
-> **Version Sync:** Matches live [**arXiv:2612.39674**](https://arxiv.org/abs/2612.39674) verbatim (`1,002` Lean 4 proofs and Julia numerics frozen for reproducibility). Post-submission open-frontier targets live cleanly outside the frozen codebase in [`impurity_goal/`](impurity_goal/) (`5` locked open leaves `IF-1`–`IF-5` + `3` proved `0`-`sorry` cross-domain bridges into `CausalSpectralClosures`, `QuantumGravity`, and `YangMills`).
+> **Version Sync:** Matches live [**arXiv:2612.39674**](https://arxiv.org/abs/2612.39674) verbatim (`1,002` Lean 4 proofs and Julia numerics frozen for reproducibility). Post-submission open-frontier targets live cleanly outside the frozen codebase in [`impurity_goal/`](impurity_goal/) (`5` locked open leaves `IF-1`–`IF-5`, `3` proved `0`-`sorry` cross-domain bridges, and [`ImpurityFrontiersBridge.lean`](impurity_goal/ImpurityFrontiersBridge.lean)).
 
 **Author:** Aaron Trowbridge (Independent Researcher, Brooklyn, NY) · **Suite:** [`CausalSpectralClosures`](https://github.com/aarontrowbridge/CausalSpectralClosures) · [`QuantumGravity`](https://github.com/aarontrowbridge/QuantumGravity) · [`YangMills`](https://github.com/aarontrowbridge/YangMills)
 
@@ -61,7 +61,7 @@ JOBS=3 julia --project=. run_all.jl
 - `impurity_complexity.pdf` & `impurity_complexity.tex` — manuscript ([arXiv:2612.39674](https://arxiv.org/abs/2612.39674))
 - `ImpurityComplexity/` — Lean 4 / Mathlib formalization (`1,002` theorems, `Audit.lean`, `AuditHardness.lean`)
 - `numerics/` — Julia verification package reproducing Appendix B
-- `impurity_goal/` — immutable post-arXiv open-frontier targets (`ImpurityFrontiersTarget.lean`, `README.md`)
+- `impurity_goal/` — immutable post-arXiv open-frontier targets (`ImpurityFrontiersTarget.lean`, `ImpurityFrontiersBridge.lean`, `README.md`)
 
 ---
 
