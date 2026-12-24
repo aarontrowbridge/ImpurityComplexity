@@ -13,6 +13,7 @@ It lives cleanly outside `ImpurityComplexity/` so that the published library (`I
 | **Cross-Domain Bridge 2** | `frontier_4_upgrades_lorentzian_spectral_frg` | **PROVED (`0` `sorry`)** | Strictly `[propext, Classical.choice, Quot.sound]` |
 | **Cross-Domain Bridge 3** | `tri_domain_herglotz_ricci_os_unification` | **PROVED (`0` `sorry`)** | Strictly `[propext, Classical.choice, Quot.sound]` |
 | **Frontier Analytic Bridge (`294` lines)** | `impurity_goal/ImpurityFrontiersBridge.lean` (`IF-1`, `IF-3`, `IF-4`) | **PROVED (`0` `sorry`)** — Brownian zero-cusp, `(1/4)^k` Z-trail, exact `γ = (3/2) t_*` DMFT `q ≤ 1/4` | Strictly `[propext, Classical.choice, Quot.sound]` |
+| **Deep Frontier Proofs (`687` lines)** | [`impurity_goal/ImpurityFrontiersDeepProofs.lean`](ImpurityFrontiersDeepProofs.lean) (`IF-1b`, `IF-2`, `IF-4`, `IF-5`) | **PROVED (`0` `sorry`)** — Brownian `J_B(0) = 0` & `O(ω⁻³)` UV envelope, PSD/CPTP cone vs. negative-weight violation, `dmftU0Radius = 1/4` & `∑'(1/4)^n = 4/3`, Lieb singlet `S → 0` vs. degenerate `S ≥ ln 2` floor | Strictly `[propext, Classical.choice, Quot.sound]` |
 | **Open Leaf `IF-1`** | `if1_sub_ohmic_correlated_bosonic_quasipoly` | **OPEN (`sorry` #1 of 5)** | Isolated `sorryAx` |
 | **Open Leaf `IF-2`** | `if2_gapless_zero_temp_fermionic_beyond_aux_modes` | **OPEN (`sorry` #2 of 5)** | Isolated `sorryAx` |
 | **Open Leaf `IF-3`** | `if3_beta0_o1_orbital_dqc1_dichotomy` | **OPEN (`sorry` #3 of 5)** | Isolated `sorryAx` |
@@ -73,4 +74,5 @@ To verify the standalone zero-`sorry` frontier analytic bridge (`IF-1` Brownian 
 
 ```bash
 PATH="$HOME/.elan/bin:$PATH" lake env lean -DwarningAsError=true ../ImpurityComplexity/impurity_goal/ImpurityFrontiersBridge.lean
+PATH="$HOME/.elan/bin:$PATH" lake env lean -DwarningAsError=true ../ImpurityComplexity/impurity_goal/ImpurityFrontiersDeepProofs.lean
 ```
