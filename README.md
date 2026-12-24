@@ -23,12 +23,12 @@ Static properties of quantum impurity models are classically polynomial-time, wh
 
 | Regime | Complexity / Runtime | Scope |
 | :--- | :--- | :--- |
-| **Smooth fermionic baths** ($O(1)$ orbitals, all $T$, driven) | $2^{O(\log^2((t + \beta)/\delta))}$ | Quasipolynomial classical algorithm via polylogarithmic bath compression & uniform-in-$T$ stability; matched by an $\Omega(\log^2)$ gapless $T=0$ mode lower bound. |
-| **Contractive Bethe-lattice DMFT** | $((1 + \Lambda_{\mathrm{imp}} + t_*) L_{\mathcal{C}} / \delta)^{O(\log(1/\delta)/\log\log(1/\delta))}$ | Unconditional runtime without smooth-iterate assumptions (which fail at $U = 0$). |
-| **Gapped $T=0$, Gaussian ($\beta \ge 0$), short-time discrete** | $\mathrm{poly}(t, 1/\delta)$ | Polynomial classical simulation; quasipolynomial for gapped discrete ground states. |
-| **Smooth bosonic baths** (bounded impurity) | $2^{O(\log^3 X)}$ | Quenches, statics ($r > 0$), and correlated real-time dynamics ($r \ge 1$). |
-| **Time-independent $L$-level equilibrium** ($\beta = \mathrm{poly}(L)$) | **BQP-complete** | Already for the single-orbital Anderson model ($N_{\mathrm{orb}} = 1$, $U n_\uparrow n_\downarrow$, $1/\mathrm{poly}(L)$ Lorentzians) and a $\le 4$-wave $12$-mode bosonic impurity. |
-| **Infinite temperature ($\beta = 0$, $O(\log L)$ orbitals)** | **DQC1-complete** | Exact threshold where continuous-bath quasipolynomial bounds break down. |
+| **Smooth fermionic baths** ($O(1)$ orbitals, all $T$, driven) | $`2^{O(\log^2((t + \beta)/\delta))}`$ | Quasipolynomial classical algorithm via polylogarithmic bath compression & uniform-in-$T$ stability; matched by an $\Omega(\log^2)$ gapless $T=0$ mode lower bound. |
+| **Contractive Bethe-lattice DMFT** | $`((1 + \Lambda_{\mathrm{imp}} + t_*) L_{\mathcal{C}} / \delta)^{O(\log(1/\delta)/\log\log(1/\delta))}`$ | Unconditional runtime without smooth-iterate assumptions (which fail at $U = 0$). |
+| **Gapped $T=0$, Gaussian ($\beta \ge 0$), short-time discrete** | $`\mathrm{poly}(t, 1/\delta)`$ | Polynomial classical simulation; quasipolynomial for gapped discrete ground states. |
+| **Smooth bosonic baths** (bounded impurity) | $`2^{O(\log^3 X)}`$ | Quenches, statics ($r > 0$), and correlated real-time dynamics ($r \ge 1$). |
+| **Time-independent $L$-level equilibrium** ($`\beta = \mathrm{poly}(L)`$) | **BQP-complete** | Already for the single-orbital Anderson model ($N_{\mathrm{orb}} = 1$, $U n_\uparrow n_\downarrow$, $`1/\mathrm{poly}(L)`$ Lorentzians) and a $\le 4$-wave $12$-mode bosonic impurity. |
+| **Infinite temperature ($\beta = 0$, $`O(\log L)`$ orbitals)** | **DQC1-complete** | Exact threshold where continuous-bath quasipolynomial bounds break down. |
 | **Multi-orbital smooth baths / OTOCs / aperiodic drives** | **NP-/QMA-hard** · **BQP-complete** | Low-$T$ hardness in $N_{\mathrm{orb}}$; BQP-completeness for many-fold OTOCs or aperiodic drives. |
 
 ---
