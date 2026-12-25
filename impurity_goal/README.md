@@ -1,5 +1,7 @@
 # Immutable Impurity Frontiers North Star (`impurity_goal/`)
 
+> **Please read first.** This folder is not part of the paper and has not been reviewed. The five targets are open questions with `sorry`. The "cross-domain bridge" theorems are elementary real-analysis statements (inequalities, integrals of powers, monotonicity). **They do not prove anything about quantum gravity or Yang–Mills theory**, whatever their names suggest. "Proved" below means that Lean accepts the stated inequality, nothing more. Statements about complexity classes in this folder were not reviewed.
+
 This directory holds the **locked, immutable open-frontier specification** for real-time quantum impurity dynamics beyond live [arXiv:2612.39674](https://arxiv.org/abs/2612.39674).
 
 It lives cleanly outside `ImpurityComplexity/` so that the published library (`ImpurityComplexity/Audit.lean` and `ImpurityComplexity/AuditHardness.lean`) remains **frozen verbatim at `1,002` verified Lean 4 theorems and `0` `sorry`**, while `impurity_goal/ImpurityFrontiersTarget.lean` imports `CausalSpectralClosures` directly to lock five anti-cheat open frontier leaves alongside three machine-verified (`0` `sorry`) cross-domain bridge theorems.

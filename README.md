@@ -3,25 +3,30 @@
 **Complexity of Real-Time Quantum Impurity Dynamics**
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.39674-B31B1B.svg)](https://arxiv.org/abs/2612.39674)
-[![Lean 4](https://img.shields.io/badge/Lean%204-1%2C002%20Theorems-1B365D.svg)](#verify-locally)
-[![Sorry](https://img.shields.io/badge/sorry-0-0F766E.svg)](#verify-locally)
+[![Lean 4](https://img.shields.io/badge/Lean%204-1%2C002%20Theorems-1B365D.svg)](#build-and-check)
+[![Sorry](https://img.shields.io/badge/sorry-0-0F766E.svg)](#build-and-check)
 [![Paper](https://img.shields.io/badge/Paper-PDF-2B6CB0.svg)](impurity_complexity.pdf)
 [![Numerics](https://img.shields.io/badge/Numerics-Julia-475569.svg)](numerics/)
 [![License](https://img.shields.io/badge/Code-BSD--3%20(No%20Patent)-6D3B8E.svg)](LICENSE)
 
-`1,002` Lean 4 / Mathlib theorems verified · `0` `sorry` · Julia numerical verification · [arXiv:2612.39674](https://arxiv.org/abs/2612.39674) · [Local PDF](impurity_complexity.pdf)
+The paper, its Lean 4 / Mathlib formalization, and a Julia package with numerical tests. [arXiv:2612.39674](https://arxiv.org/abs/2612.39674) · [local PDF](impurity_complexity.pdf). A preprint, **not peer reviewed**.
 
-> **Version Sync:** Matches live [**arXiv:2612.39674**](https://arxiv.org/abs/2612.39674) verbatim (`1,002` Lean 4 proofs and Julia numerics frozen for reproducibility). Post-submission open-frontier targets live cleanly outside the frozen codebase in [`impurity_goal/`](impurity_goal/) (`5` locked open leaves `IF-1`–`IF-5`, `3` proved `0`-`sorry` cross-domain bridges, [`ImpurityFrontiersBridge.lean`](impurity_goal/ImpurityFrontiersBridge.lean), and [`ImpurityFrontiersDeepProofs.lean`](impurity_goal/ImpurityFrontiersDeepProofs.lean)).
+**Author:** Aaron Trowbridge (Independent Researcher, Brooklyn, NY).
 
-**Author:** Aaron Trowbridge (Independent Researcher, Brooklyn, NY) · **Suite:** [`CausalSpectralClosures`](https://github.com/aarontrowbridge/CausalSpectralClosures) · [`QuantumGravity`](https://github.com/aarontrowbridge/QuantumGravity) · [`YangMills`](https://github.com/aarontrowbridge/YangMills)
+**Use of language models:** derivations, Lean files, scripts and text were produced with Gemini (Google) and Claude (Anthropic).
 
-**AI Note:** Built collaboratively with **Gemini 4 Neon** in **Antigravity** across derivations, Lean 4 formalization, numerical scripts, and drafting — everything formal is independently machine-checked by Lean 4 (`0 sorry`).
+## What the formalization does and does not say
+
+- The library compiles without `sorry`, and its 1,002 audited theorems use only Lean's three standard axioms. **An axiom check does not show what a theorem assumes.** The appendix "Formal verification" of the paper states, result by result, what is verified and how.
+- Complexity classes are not defined in Lean. Lean proves the quantitative statements from which the paper argues membership and hardness.
+- The version here matches the arXiv version. It is kept as published.
+- [`impurity_goal/`](impurity_goal/) is not part of the paper. It holds open questions written as Lean targets (with `sorry`) and some elementary lemmas. See the note at the top of its README.
 
 ---
 
-## Core Result: Mapping the Classical–Quantum Boundary
+## Main statements of the paper
 
-Static properties of quantum impurity models are classically polynomial-time, whereas general real-time evolution is **BQP-complete**. This paper locates the exact algorithmic and complexity-theoretic boundary for real-time correlators in correlated thermal states — and machine-checks every theorem, algorithm, runtime bound, and hardness reduction in Lean 4 (`v4.37.1`).
+Summary of what the paper claims; see the paper for hypotheses and proofs.
 
 | Regime | Complexity / Runtime | Scope |
 | :--- | :--- | :--- |
@@ -35,7 +40,7 @@ Static properties of quantum impurity models are classically polynomial-time, wh
 
 ---
 
-## Verify Locally
+## Build and check
 
 ### Lean 4 Proofs (`leanprover/lean4:v4.37.1`, ~30 min on 8 cores)
 
@@ -47,7 +52,7 @@ lake env lean Audit.lean
 lake env lean AuditHardness.lean
 ```
 
-### Julia Numerical Verification (Appendix B)
+### Numerical tests (Appendix B)
 
 ```bash
 cd numerics
@@ -60,8 +65,8 @@ JOBS=3 julia --project=. run_all.jl
 
 - `impurity_complexity.pdf` & `impurity_complexity.tex` — manuscript ([arXiv:2612.39674](https://arxiv.org/abs/2612.39674))
 - `ImpurityComplexity/` — Lean 4 / Mathlib formalization (`1,002` theorems, `Audit.lean`, `AuditHardness.lean`)
-- `numerics/` — Julia verification package reproducing Appendix B
-- `impurity_goal/` — immutable post-arXiv open-frontier targets (`ImpurityFrontiersTarget.lean`, `ImpurityFrontiersBridge.lean`, `ImpurityFrontiersDeepProofs.lean`, `README.md`)
+- `numerics/` — Julia package that reproduces Appendix B
+- `impurity_goal/` — open questions as Lean targets, and elementary lemmas; not part of the paper
 
 ---
 
@@ -80,3 +85,7 @@ JOBS=3 julia --project=. run_all.jl
 ```
 
 - **Code (`ImpurityComplexity/` and `numerics/`):** BSD 3-Clause License with explicit patent rights reservation ([`LICENSE`](LICENSE)). No express or implied patent license is granted; the text of the paper is not covered by this license.
+
+## Related repositories
+
+[`CausalSpectralClosures`](https://github.com/aarontrowbridge/CausalSpectralClosures) (small Lean library), [`QuantumGravity`](https://github.com/aarontrowbridge/QuantumGravity) (an exploratory project on positivity and gravity), [`YangMills`](https://github.com/aarontrowbridge/YangMills) (an exploratory project around the mass gap; the problem is not solved there). The paper here does not depend on them.
